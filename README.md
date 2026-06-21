@@ -8,10 +8,9 @@ Public reference documentation for tools and applications I have built.
 
 ## How this repository is organized
 
-Each documented tool has two things:
+Each documented tool has its own folder named after it:
 
-- **`<ToolName>.md`** — a dedicated documentation page (features, tech stack, architecture, usage guide).
-- **`<ToolName>/`** — a folder containing screenshots referenced by that page.
+- **`<ToolName>/`** — contains the tool's documentation page **`<ToolName>.md`** (features, tech stack, architecture, usage guide) along with the screenshots it references.
 
 This `README.md` is the index that links to every tool.
 
@@ -21,7 +20,7 @@ This `README.md` is the index that links to every tool.
 
 | Project | Documentation | Summary |
 |---------|---------------|---------|
-| **PII Detection & Redaction Tool** | [PII-Shield.md](PII-Shield.md) | Automated PII scanning and role-based dynamic masking for PostgreSQL, built for compliance with Indian data-protection laws (DPDPA 2023, SPDI Rules 2011, IT Act 2000). |
+| **PII Detection & Redaction Tool** | [PII-Shield/PII-Shield.md](PII-Shield/PII-Shield.md) | Automated PII scanning and role-based dynamic masking for PostgreSQL, built for compliance with Indian data-protection laws (DPDPA 2023, SPDI Rules 2011, IT Act 2000). |
 
 ---
 

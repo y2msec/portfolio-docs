@@ -2,7 +2,7 @@
 
 Automated scanning and dynamic masking of Personally Identifiable Information (PII) in PostgreSQL databases, built for compliance with Indian data protection laws — **DPDPA 2023**, **SPDI Rules 2011**, and **IT Act 2000**.
 
-> Part of my public [documentation hub](README.md). This page documents the **PII Detection & Redaction Tool**; its source code is maintained in a separate **private** repository and is available on request.
+> Part of my public [documentation hub](../README.md). This page documents the **PII Detection & Redaction Tool**; its source code is maintained in a separate **private** repository and is available on request.
 
 ---
 
@@ -25,27 +25,27 @@ Automated scanning and dynamic masking of Personally Identifiable Information (P
 ### Database Connections
 Manage multiple PostgreSQL connections, test connectivity, and run one-click prerequisite setup.
 
-![Database Connections](PII-Shield/connections.png)
+![Database Connections](connections.png)
 
 ### Results Dashboard
 Every detected PII column with its type, applicable law, confidence, match ratio, mixed-content and redaction status — filterable and CSV-exportable.
 
-![PII Detection Results](PII-Shield/results-dashboard.png)
+![PII Detection Results](results-dashboard.png)
 
 ### Manage Exceptions
 Grant specific users plaintext access on a per-table basis. Exceptions are strictly table-scoped and revocable.
 
-![Manage Masking Exceptions](PII-Shield/manage-exceptions.png)
+![Manage Masking Exceptions](manage-exceptions.png)
 
 ### Remove Redaction
 Select masked columns and lift dynamic masking — generate the SQL or apply it directly on the database.
 
-![Remove Redaction](PII-Shield/remove-redaction.png)
+![Remove Redaction](remove-redaction.png)
 
 ### Compare Scans
 Diff two scans of the same database: PII changes, newly masked/unmasked columns, and confidence deltas.
 
-![Compare Scans](PII-Shield/compare-scans.png)
+![Compare Scans](compare-scans.png)
 
 ---
 
